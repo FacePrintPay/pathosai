@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/pathosai",
+  "stack": [
+    ".html(13)",
+    ".js(13)",
+    ".json(7)",
+    "no_ext(4)"
+  ],
+  "what_it_does": "Built by Cygel White",
+  "file_count": 44,
+  "gh_pages_url": "https://faceprintpay.github.io/pathosai/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/github_all_repos/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/github-repos/constellation25/github_all_repos/PaThosAi/virtual-platform/DOCUMENTATION.md",
+    "recovered://ALL-FILES/termux_home/github_sync/PaThosAi/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/PaThosAi/virtual-platform/DOCUMENTATION.md"
+  ],
+  "synced_at": "2026-12-21T21:24:58.929594"
+}
